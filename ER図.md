@@ -1,1 +1,1 @@
-![ER図](images/ER図.png)
+![ER図](images/ER.png)
