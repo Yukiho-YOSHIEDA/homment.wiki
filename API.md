@@ -36,8 +36,8 @@ No
 Yes
 
 ### body パラメータ
-* comment
-    * 選択された文字列
+* action
+    * 選択されたactionの文字列
 
 ### 備考
 * 発表中の応援コメント
